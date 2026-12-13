@@ -1,0 +1,31 @@
+{
+  "name": "MămSwipe (ĂnGìNay) — Lướt Chốt Món Trong 20 Giây",
+  "short_name": "MămSwipe",
+  "description": "Lướt dọc chốt món ăn theo thời tiết & khẩu vị thực tế, rủ nhóm chốt kèo 30s và chia bill VietQR.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0C0E",
+  "theme_color": "#0B0C0E",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lướt Món Ngay",
+      "short_name": "Lướt Món",
+      "url": "/"
+    },
+    {
+      "name": "Mở Nhanh Trong Zalo",
+      "short_name": "Zalo Kèo Nhóm",
+      "url": "/zalo"
+    }
+  ]
+}

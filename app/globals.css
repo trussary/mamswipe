@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-obsidian: #0B0C0E;
+  --color-alabaster: #F7F6F2;
+  --color-ink: #141517;
+  --color-flame: #F97316;
+  --color-flame-dark: #EA580C;
+  --color-emerald-fresh: #10B981;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background-color: #0B0C0E;
+    color: #141517;
+    font-family: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+    touch-action: manipulation;
+  }
+
+  @media (min-width: 1024px) {
+    html,
+    body {
+      background-color: #F7F6F2;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+
+.feed-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(11, 12, 14, 0.92) 0%,
+    rgba(11, 12, 14, 0.56) 24%,
+    rgba(11, 12, 14, 0.12) 42%,
+    rgba(11, 12, 14, 0) 56%,
+    rgba(11, 12, 14, 0) 84%,
+    rgba(11, 12, 14, 0.42) 100%
+  );
+}
+
+.hero-top-fade {
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 12, 14, 0.52) 0%,
+    rgba(11, 12, 14, 0.18) 55%,
+    rgba(11, 12, 14, 0) 100%
+  );
+}
+
+.hero-bottom-fade {
+  background: linear-gradient(
+    to top,
+    #0B0C0E 0%,
+    rgba(11, 12, 14, 0.72) 38%,
+    rgba(11, 12, 14, 0) 100%
+  );
+}
+
+@keyframes dishShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.dish-img-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.06) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: dishShimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dish-img-shimmer {
+    animation: none;
+  }
+}
+
+@keyframes slideUpSheet {
+  from {
+    transform: translateY(18px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: slideUpSheet 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

@@ -1,0 +1,20 @@
+{
+  "app": {
+    "title": "MămSwipe (ĂnGìNay)",
+    "headerColor": "#0B0C0E",
+    "textColor": "white",
+    "statusBarColor": "#0B0C0E",
+    "leftButton": "back",
+    "statusBar": "normal",
+    "actionBarHidden": true,
+    "hideIOSSafeAreaBottom": false
+  },
+  "listCSS": [],
+  "listSyncJS": [],
+  "listAsyncJS": [],
+  "pages": [
+    "/",
+    "/zalo",
+    "/room/[code]"
+  ]
+}
