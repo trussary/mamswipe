@@ -27,6 +27,11 @@ description: MămSwipe project architecture, hotspot ownership, model/quota rule
 - `lib/dishes-db.ts`
 - `app/globals.css`
 
+## Code Intelligence (CodeGraph)
+- Always call MCP tool `codegraph_explore` (server `codegraph`) **first** before using `read_file` or grep/search whenever exploring the codebase, tracing flows, or preparing to edit code in this repo.
+- Treat verbatim source returned by `codegraph_explore` as already read; only fall back to `read_file`/grep for non-indexed files (configs, markdown docs), stale files flagged by CodeGraph's staleness banner, or if `.codegraph/` is not yet initialized.
+- When defining subagents that explore or edit code in this repo, enable MCP tools (`EnableMCPTools: true`) when appropriate so they can also use `codegraph_explore`.
+
 ## Commands & Checks
 - Typecheck: `npm run typecheck`
 - Lint: `npm run lint`

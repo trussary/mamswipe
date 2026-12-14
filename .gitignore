@@ -35,3 +35,6 @@ next-env.d.ts
 playwright-report/
 test-results/
 
+# codegraph local index
+.codegraph/
+
